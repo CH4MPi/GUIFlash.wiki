@@ -13,7 +13,7 @@ data = {             'image': '../../gui/tankmen/role/big/commander.png',
                      'alignY': COMPONENT_ALIGN.TOP
         }
 
-g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.IMAGE, {data['image']})
+g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.IMAGE, data)
 </code></pre>
 
 Explanation:

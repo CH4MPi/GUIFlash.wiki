@@ -17,10 +17,10 @@ g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.IMAGE, {data['image']})
 </code></pre>
 
 Explanation:
-* imagePath: relative path to the image to display
-* imageAlt: path to an alternate image to be displayed if the file defined under 'imagePath' cannot be found
+* image: relative path to the image to display
+* imageAlt: relative path to an alternate image to be displayed if the file defined under 'image' cannot be found
 * alpha: float value that set the transparent. 0 means not visible, 1.0 is fully visible
-* x: the x-position on the GUI where the image will be displayed
-* y: the y-position on the GUI where the image will be displayed
+* x: the x-position on the GUI where the image will be displayed related to the alignX-value.
+* y: the y-position on the GUI where the image will be displayed related to the alignY-value
 * alignX: the X-alignment of the text
 * alignY: the Y-alignment of the text

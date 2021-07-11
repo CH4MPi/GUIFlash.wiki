@@ -1,1 +1,1 @@
-© 2020 CHAMPi
+© since 2020 by CHAMPi

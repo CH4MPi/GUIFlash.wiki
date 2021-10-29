@@ -1,4 +1,3 @@
-<pre><code>
 ```python
 # import the guiflash module
 from gambiter import g_guiFlash
@@ -17,4 +16,3 @@ g_guiFlash.updateComponent('labelAlias', {'glowfilter': { 'alpha': 0.6,
                                                           'quality': 2,
                                                           'strength': 5}})
 ```
-</code></pre>

@@ -1,7 +1,7 @@
 ```python
 # import the guiflash module
 from gambiter import g_guiFlash
-from gambiter.flash import COMPONENT_TYPE
+from gambiter.flash import COMPONENT_ALIGN, COMPONENT_TYPE
 
 # create an image component
 data = {             'image': '../../gui/tankmen/role/big/commander.png',

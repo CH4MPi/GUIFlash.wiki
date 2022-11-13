@@ -26,7 +26,7 @@ g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, { 'text': 'Hello,
                                                                                       'margin': 3,
                                                                                       'ellipseWidth': 15,
                                                                                       'fill': True,
-                                                                                      'thickness': 3,
+                                                                                      'thickness': 3
                                                                                       }
                                                                 })
 ```

@@ -13,6 +13,7 @@ from gambiter.flash import COMPONENT_TYPE
 #    0 = normal rectangle
 #    greater as 0 = The width of the ellipse used to draw the rounded corners (in pixels)
 # fill: fills the border with the defined color. - default: True
+# thickness: An integer that indicates the thickness of the line in points; valid values are 0-255. If a number is not specified, or if the parameter is undefined, a line is not drawn. If a value of less than 0 is passed, the default is 0. The value 0 indicates hairline thickness; the maximum thickness is 255. If a value greater than 255 is passed, the default is 255.
 
 # create a label component (and add a customBackground)
 g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, { 'text': 'Hello, world!',
